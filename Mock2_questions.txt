@@ -1,0 +1,168 @@
+1) Dictionary methods and in what form the values are returned.
+2) Write a closure function
+3) Different types of arguments and what are the data types of *args, **kwargs while printing
+4) Why is a fucntion called a first class object?
+5) sort by 1st index of all the tuples [(1,3), (5,1), (5, 8),(6, 0), (2, 6)]
+6) Execute higher order functions with an example each
+7) Infinte loop using for
+8) what will be the output of the below code: 
+x = 10
+if x > 5:
+    x = x + 2
+if x > 8:
+    x = x + 3
+else:
+    x = x + 4
+print(x)
+
+9) Output?
+for i in range(3):
+    print(i)
+else:
+    print("Done")
+
+10) Output?
+for i in range(5):
+    if i == 3:
+        break
+else:
+    print("Loop finished")
+
+11) Output?
+def func(a, b=[]):
+    b.append(a)
+    return b
+
+print(func(1))
+print(func(2))
+
+12) Output?
+x = 0
+for i in range(1, 4):
+    x += i
+print(i, x)
+
+13) Output?
+def outer():
+    x = 5
+    def inner():
+        x = 10
+        print("Inner:", x)
+    inner()
+    print("Outer:", x)
+
+outer()
+
+14) Output?
+nums = [1, 2, 3]
+for n in nums:
+    nums.append(n + 3)
+    if len(nums) > 6:
+        break
+print(nums)
+
+15) Output?
+for i in range(3):
+    for j in range(i):
+        print(j, end=" ")
+    print()
+
+16) Output
+a = [1, 2, 3]
+b = a
+b.append(4)
+print(a)
+
+17) Output?
+x = 2
+def multiply():
+    global x
+    x = x * 2
+multiply()
+print(x)
+
+18) Output
+x = 2
+def multiply():
+    x = x * 2
+multiply()
+print(x)
+
+19) Output?
+class Student:
+    school = "ABC School"
+    def __init__(self, name):
+        self.name = name
+
+s1 = Student("Amit")
+s2 = Student("Riya")
+s2.school = "XYZ School"
+print(s1.school, s2.school)
+
+20) Output?
+print([1,2,3] == [1,2,3])
+print([1,2,3] is [1,2,3])
+
+21) Output?
+print(bool([""])
+print(bool([])
+
+22) Output?
+print('5' * 3)
+print(5 * '3')
+
+23) Output?
+print(int(True) + int(True) + int(True) * int(True + True))
+
+24) Output?
+x = [1,2,3]
+print(x.pop() + x.pop())
+
+25) Output?
+print([] is [])
+print(() is ())
+print('' is '')
+
+26) define two classes, both have constructors. Call constructor of class 1 in class 2.
+27) create an abstract class and define two abstract methods in it.
+28) inherit these methods in subclass and define it in the subclass.
+29) Write a private variable 
+30) Access the private variable created in the above example
+31) Access within the same class
+32) Output?
+a= {1,2,3}
+a.append(4)
+a.pop()
+print(a)
+
+33) Output?
+a = 10
+print(b)
+
+34) Output?
+2//0
+
+35) Output?
+int("0")
+
+36) What are the types of variables in function?
+37) How to count no of objects created for the class?
+38) Pillars of OOPs
+39) What is encapsulation?
+40) What is inheritance
+41) Types of inheritance
+42) Why to use super() keyword
+43) What is the algorithm used MRO?
+44) Does python support multiple inheritance?
+45) Does python support method overriding?
+46) If there are many methods with same name then which one will be executed?
+47) Encapsulation variables and where can they be accessed?
+48) Which SOLID principle is covered in polymorphism?
+49) What is Interface Seggregation?
+50) Higher Order function names
+51) 4 Properties of list
+52) discard and remove difference
+53) Update method in Dictionary
+54) What are control statements?
+55) What is enumerate?
+56) What is lambda function?

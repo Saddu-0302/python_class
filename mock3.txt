@@ -1,0 +1,155 @@
+1. What is Object-Oriented Programming (OOP)?
+OOP is a programming approach that models real-world entities as objects containing data and behavior, improving modularity, reusability, and maintainability.
+
+2. What are the main principles of OOP?
+OOP is based on four principles: Encapsulation, Inheritance, Polymorphism, and Abstraction—together they promote structured, reusable, and scalable code.
+
+3. What is a class?
+A class is a blueprint defining attributes and methods to create objects representing real-world entities or concepts.
+
+4. What is an object?
+An object is an instance of a class that holds specific data and can perform actions defined by the class.
+
+5. What is the difference between a class and an object?
+A class defines structure and behavior; an object is a specific instance with actual data following that structure.
+
+6. What is encapsulation? Give an example.
+Encapsulation hides internal data from outside access, allowing controlled interaction through methods or properties, e.g., using private attributes with getters and setters.
+
+7. What is inheritance?
+Inheritance allows one class to acquire attributes and methods from another, enabling code reuse and hierarchical relationships.
+
+8. What is polymorphism?
+Polymorphism lets different classes implement the same interface or method name with different behavior depending on context.
+
+9. What is abstraction?
+Abstraction hides unnecessary details and shows only essential features, simplifying interaction with complex systems.
+
+10. What is the difference between abstraction and encapsulation?
+Abstraction focuses on hiding complexity conceptually; encapsulation hides implementation details within class code.
+
+11. What is the difference between method overloading and overriding?
+Overloading defines multiple methods with the same name but different parameters; overriding redefines a parent method in a child class.
+
+12. What is a constructor?
+A constructor is a special method called automatically when an object is created, used to initialize attributes.
+
+13. What is the difference between a constructor and a method?
+Constructors initialize objects automatically; methods perform specific operations and can be called multiple times.
+
+14. Can a constructor be overloaded?
+Python doesn’t support multiple constructors; it uses default parameters to mimic overloading behavior.
+
+15. What is the difference between this and super keyword?
+Python uses self to refer to the current instance and super() to call parent class methods or constructors.
+
+🟡 Intermediate Level
+
+16. Explain access modifiers (public, private, protected).
+Public members are accessible everywhere, protected members are accessible in subclasses, and private members are restricted within the same class.
+
+17. What is data hiding in OOP?
+Data hiding restricts external access to sensitive information using private attributes to ensure controlled data modification.
+
+18. What is the difference between composition and inheritance?
+Inheritance defines “is-a” relationships by extending classes; composition defines “has-a” relationships by including class objects.
+
+19. What is the “is-a” and “has-a” relationship?
+“Is-a” denotes inheritance (Dog is an Animal); “has-a” denotes composition (Car has an Engine).
+
+20. Can we achieve multiple inheritance in your language? How?
+Yes, Python supports multiple inheritance by allowing a class to inherit from multiple parent classes simultaneously.
+
+21. What is an abstract class?
+An abstract class contains abstract methods without implementation and cannot be instantiated; it defines a common interface for subclasses.
+
+22. What is an interface?
+Python uses abstract base classes as interfaces, enforcing subclasses to implement specific methods.
+
+23. What is the difference between an abstract class and an interface?
+Abstract classes can include concrete and abstract methods; interfaces contain only abstract methods and constants.
+
+24. Can an abstract class have a constructor?
+Yes, abstract classes can have constructors to initialize common attributes for all subclasses.
+
+25. What is the role of the final keyword (or equivalent in Python)?
+Python lacks final; immutability can be simulated using conventions or decorators to prevent modification or inheritance.
+
+26. What is method overriding?
+Overriding allows a subclass to redefine a parent method, providing a new implementation for the same method name.
+
+27. What is operator overloading?
+Operator overloading allows customizing behavior of built-in operators (like +, ==) for user-defined classes.
+
+28. What is dynamic binding (late binding)?
+Dynamic binding resolves method calls at runtime, supporting polymorphism and flexible behavior across classes.
+
+29. What is static binding (early binding)?
+Static binding resolves method or variable references at compile time before execution, typically for static methods.
+
+30. What is the difference between shallow copy and deep copy?
+Shallow copy duplicates object references; deep copy creates independent copies of nested objects too.
+
+🔵 Advanced Level
+
+31. Explain SOLID principles in OOP.
+SOLID: Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion—principles ensuring clean, maintainable, and scalable object-oriented design.
+
+32. What are design patterns? Name a few commonly used ones.
+Design patterns are reusable solutions to common problems; examples include Singleton, Factory, Observer, and Strategy patterns.
+
+33. What is dependency injection?
+Dependency injection provides class dependencies externally rather than creating them inside, improving testability and flexibility.
+
+34. What is the difference between aggregation and composition?
+Composition implies ownership where parts can’t exist without the whole; aggregation allows independent lifetimes of associated objects.
+
+35. What is the diamond problem in multiple inheritance?
+It occurs when a class inherits from multiple classes having a common ancestor, causing ambiguity in method resolution.
+
+36. How can you prevent inheritance?
+In Python, inheritance can be discouraged using final class decorators or design conventions.
+
+37. What are getter and setter methods?
+Getter retrieves an attribute’s value; setter modifies it, ensuring controlled access and validation.
+
+38. What is an inner class (or nested class)?
+An inner class is defined within another class, used to logically group related functionality.
+
+39. How do you achieve polymorphism in runtime?
+Runtime polymorphism is achieved through method overriding where the called method depends on the object type.
+
+40. What is object cloning?
+Object cloning creates a new object with the same state as an existing one, often via copying.
+
+41. What is metaclass (in Python) or reflection (in Java/C++)?
+A metaclass controls class creation in Python; reflection inspects and modifies program behavior at runtime.
+
+42. How does garbage collection work in OOP languages?
+Garbage collection automatically frees memory by destroying objects no longer referenced in the program.
+
+43. What is the difference between immutable and mutable objects?
+Immutable objects can’t be changed after creation; mutable ones can be modified in place.
+
+44. How do static variables differ from instance variables?
+Static variables belong to the class and are shared; instance variables belong to individual objects.
+
+45. Explain cohesion and coupling in OOP design.
+Cohesion measures internal module focus; coupling measures interdependence between modules—low coupling and high cohesion are ideal.
+
+⚫ Scenario-Based
+
+46. How would you design a class for a BankAccount system?
+Include attributes like account number and balance, and methods for deposit, withdrawal, and statement to model real-world bank operations.
+
+47. How would you model a Library management system using OOP concepts?
+Use classes like Book, Member, and Library with relationships such as borrowing, returning, and managing inventory.
+
+48. If you have a Shape base class, how would you design Circle and Rectangle classes?
+Define a base Shape class with abstract area method; implement specific formulas in Circle and Rectangle subclasses.
+
+49. How would you restrict object creation in a class (Singleton pattern)?
+Ensure only one instance exists by controlling object creation through a shared static instance.
+
+50. Can you explain how OOP improves code reusability and maintainability with examples?
+OOP promotes reusability via inheritance, abstraction, and encapsulation—allowing modular updates without affecting unrelated parts of code.
